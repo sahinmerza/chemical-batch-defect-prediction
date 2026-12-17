@@ -1,8 +1,12 @@
 # Chemical Batch Defect Prediction
 
-Predict whether a manufacturing batch will be **OffSpec** or **InSpec** using recipe information, reactor sensor readings and in-process laboratory tests. The goal is to flag potentially defective batches for additional quality checks before final release testing.
+# Chemical Batch Defect Prediction
 
-This applied AI and Data Science training project uses academy-provided synthetic manufacturing data, shared with permission. It is a demonstration, not a deployed quality-control system.
+A binary classification project to predict whether a chemical production batch will meet product quality specifications (InSpec) or fail them (OffSpec), using batch recipes, reactor sensor readings and in-process laboratory measurements.
+
+The project compares logistic regression with a feedforward neural network (MLP). Since missing an off-spec batch can lead to reprocessing, material waste and production delays, the main focus is on improving recall through classification threshold tuning while maintaining reasonable precision.
+
+The datasets are synthetic and represent a chemical manufacturing process.
 
 ## Results at a glance
 
