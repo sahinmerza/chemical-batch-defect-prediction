@@ -1,7 +1,5 @@
 # Chemical Batch Defect Prediction
 
-# Chemical Batch Defect Prediction
-
 A binary classification project to predict whether a chemical production batch will meet product quality specifications (InSpec) or fail them (OffSpec), using batch recipes, reactor sensor readings and in-process laboratory measurements.
 
 The project compares logistic regression with a feedforward neural network (MLP). Since missing an off-spec batch can lead to reprocessing, material waste and production delays, the main focus is on improving recall through classification threshold tuning while maintaining reasonable precision.
